@@ -4,6 +4,8 @@ from odoo import http
 from odoo.http import request
 
 
+import utils.transport
+import utils.session
 class SslcommerzController(http.Controller):
     _return_url = '/payment/sslcommerz/return'
     _ipn_url = '/payment/sslcommerz/ipn'
